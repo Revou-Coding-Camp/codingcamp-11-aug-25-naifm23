@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav__inner">
+      <div class="nav__brand" aria-label="site brand">
+        <span class="nav__emoji" aria-hidden="true">🙂</span>
+        <span class="nav__title">Naila's Portofolio</span>
+      </div>
+      <ul class="nav__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Our Profile</a></li>
+        <li><a href="#hq">Our Headquarters</a></li>
+        <li><a href="#messageus">Message Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="home" class="banner">
+    <div class="container banner__content">
+      <h1 class="banner__title">Hi <span id="displayName">Guest</span>,<br/> Welcome to Website</h1>
+      <p class="banner__subtitle">Enter your name below.</p>
+      <div class="banner__inline-input">
+        <label for="greetingName" class="sr-only">Your Name</label>
+        <input id="greetingName" type="text" placeholder="Type your name..." autocomplete="name" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="profile" class="section">
+      <div class="container">
+        <h2 class="section__title">Our Profile</h2>
+        <div class="profile__grid">
+          <article class="card">
+            <h3>About the Company</h3>
+            <p>We are a forward‑thinking company focused on building simple, delightful web experiences. 
+              Our team values collaboration, reliability, and continuous learning.</p>
+          </article>
+          <article class="card">
+            <h3>Vision</h3>
+            <p>To empower people through accessible technology.</p>
+          </article>
+          <article class="card">
+            <h3>Mission</h3>
+            <ul>
+              <li>Deliver high‑quality products that solve real problems.</li>
+              <li>Grow sustainably with our partners and community.</li>
+              <li>Invest in our people and culture.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hq" class="section section--muted">
+      <div class="container">
+        <h2 class="section__title">Our Headquarters</h2>
+        <div class="hq__grid">
+          <div class="hq__item">
+            <div class="circle"></div>
+            <p>Jakarta</p>
+          </div>
+          <div class="hq__item">
+            <div class="circle"></div>
+            <p>Bandung</p>
+          </div>
+          <div class="hq__item">
+            <div class="circle"></div>
+            <p>Surabaya</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="section" id="messageus">
+  <div class="container">
+    <h2 class="section__title">Message Us</h2>
+
+    <div class="messageus__grid">
+      <!-- FORM KIRI -->
+      <form class="card form form--mockup" id="contactForm" novalidate>
+        <div class="form__row">
+          <label for="name">Nama</label>
+          <input id="name" type="text" placeholder="Nama" />
+        </div>
+
+        <div class="form__row">
+          <label for="birthdate">Tanggal Lahir</label>
+          <input id="birthdate" type="date" />
+        </div>
+
+        <div class="form__row">
+          <label>Jenis Kelamin</label>
+          <div class="gender-options">
+            <label><input type="radio" name="gender" value="Laki-Laki" /> Laki-Laki</label>
+            <label><input type="radio" name="gender" value="Perempuan" /> Perempuan</label>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <label for="message">Pesan</label>
+          <textarea id="message" placeholder="Pesan"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+</section>
+<!-- KOTAK HASIL KANAN -->
+      <aside class="card result-box" aria-live="polite">
+        <p><strong>Current time</strong> : <span id="out-time">-</span></p>
+        <p><strong>Nama</strong> : <span id="out-name">-</span></p>
+        <p><strong>Tanggal Lahir</strong> : <span id="out-birthdate">-</span></p>
+        <p><strong>Jenis Kelamin</strong> : <span id="out-gender">-</span></p>
+        <p><strong>Pesan</strong> : <span id="out-message">-</span></p>
+      </aside>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Naila's Company </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
